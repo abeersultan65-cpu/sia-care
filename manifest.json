@@ -4,7 +4,7 @@
   "start_url": ".",
   "display": "standalone",
   "background_color": "#EAF2FB",
-  "theme_color": "#042E5B",
+  "theme_color": "#EAF2FB",
   "description": "SIA - Operation ID web app",
   "orientation": "portrait-primary",
   "prefer_related_applications": false,
